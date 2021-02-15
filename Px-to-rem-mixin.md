@@ -4,5 +4,5 @@
 ```
 @use 'sass-brick/mixins' as brick;
 
-@include brick..rem(16px);
+@include brick.rem(16px);
 ```
