@@ -1,3 +1,5 @@
+# FONT MIXIN
+
 ## Пример использования
 ```
 @use 'sass-brick/mixins' as brick;
